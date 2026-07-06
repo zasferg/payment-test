@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Local environment files
+.env
+
+
+# IDE settings
+.vscode/
+.idea/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker / local data
+postgres_data/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
